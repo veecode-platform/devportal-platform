@@ -84,7 +84,7 @@ and a tone reference, not a copy source.
 | `dynamic-plugins/wrappers/*/package.json` | Wrapper conventions (frontend vs backend role, scalprum name, peer deps). |
 | `CLAUDE.md` | **Use cautiously** — it's currently stale (lists 8 docs that don't exist). Use for spirit, not facts. After you finish, update its `docs/` section to reflect what now exists. |
 
-`devportal-base/docs/` (`/home/gio/devportal/devportal-base/docs/`)
+`devportal-base/docs/`
 is a **shape reference** — what topics are covered, what tone, what
 the section structure looks like. Do not copy paragraphs verbatim
 without re-verifying every claim against this repo's code.
@@ -129,7 +129,7 @@ for docs you decided to skip; the inherited list is wrong today.
   referenced in `CLAUDE.md` as legacy and they live in their own repo.
 - **Don't add MCP / Letta / Knowledge / non-existent integrations.**
   Greenfield ships without them; that's the deliberate decision in the
-  plan (`/home/gio/.claude/plans/abundant-knitting-cloud.md`).
+  plan.
 - **Don't restructure `docs/adr/`.** ADRs are immutable history.
 
 ## Deliverable format
@@ -163,8 +163,7 @@ for docs you decided to skip; the inherited list is wrong today.
 
 ## Where to ask if stuck
 
-The plan that bootstrapped this repo is
-`/home/gio/.claude/plans/abundant-knitting-cloud.md` — it has the
+The plan that bootstrapped this repo is kept outside it, with the
 6-step history and key decisions. If a doc topic doesn't appear in
 the plan, the answer probably isn't on paper anywhere yet; flag it in
 chat rather than inventing.

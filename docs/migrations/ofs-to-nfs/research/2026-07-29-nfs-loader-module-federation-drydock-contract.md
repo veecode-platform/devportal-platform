@@ -163,7 +163,7 @@ O `./alpha` do próprio `plugin-app` é um export específico desse pacote — n
 
 Nas fontes upstream v1.53 consultadas, não encontrei `ENABLE_STANDARD_MODULE_FEDERATION` como uma chave do Backstage. No `devportal-platform`, ela é uma convenção local.
 
-Em [`packages/backend/src/index.ts`](/home/gio/devportal/devportal-platform/packages/backend/src/index.ts:111), o backend faz o seguinte:
+Em [`packages/backend/src/index.ts`](../../../../packages/backend/src/index.ts), o backend faz o seguinte:
 
 - quando a variável não é `true`, registra um provider no-op para `dynamicPluginsFrontendServiceRef`;
 - quando é `true`, deixa o service factory upstream atender a referência e servir os remotes MF.
@@ -176,7 +176,7 @@ ENABLE_STANDARD_MODULE_FEDERATION=true
     mas não é suficiente para provar NFS dinâmico
 ```
 
-Também é necessário que o app frontend instale `dynamicFrontendFeaturesLoader()`, que o plugin tenha os artefatos MF corretos e que o browser consiga materializar a feature. O `dev-next` local ativa a variável em [`package.json`](/home/gio/devportal/devportal-platform/package.json:12), mas o controle NFS atual em [`packages/app-next/src/App.tsx`](/home/gio/devportal/devportal-platform/packages/app-next/src/App.tsx:1) usa `createApp()` sem declarar o dynamic feature loader. Esse controle é, portanto, evidência de boot/discovery NFS estático, não ainda uma prova da frota dinâmica OCI/MF.
+Também é necessário que o app frontend instale `dynamicFrontendFeaturesLoader()`, que o plugin tenha os artefatos MF corretos e que o browser consiga materializar a feature. O `dev-next` local ativa a variável em [`package.json`](../../../../package.json), mas o controle NFS atual em [`packages/app-next/src/App.tsx`](../../../../packages/app-next/src/App.tsx) usa `createApp()` sem declarar o dynamic feature loader. Esse controle é, portanto, evidência de boot/discovery NFS estático, não ainda uma prova da frota dinâmica OCI/MF.
 
 ## 4. Contrato observável recomendado para um target NFS do Drydock
 

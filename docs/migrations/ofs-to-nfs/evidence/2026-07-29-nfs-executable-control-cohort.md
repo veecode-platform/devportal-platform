@@ -116,7 +116,7 @@ Facts were collected from the current artifacts with:
 ```text
 DRYDOCK_FRONTEND_SYSTEM=nfs BUNDLE_TAG_OVERRIDE=bs_1.53.0 \
 DRYDOCK_NFS_FACTS_DIR=/tmp/nfs-control-cohort/facts \
-DRYDOCK_METADATA_WARNINGS_DIR=/home/gio/devportal/devportal-platform/docs/migrations/ofs-to-nfs/evidence/fixtures/nfs-control-cohort \
+DRYDOCK_METADATA_WARNINGS_DIR=/path/to/devportal-platform/docs/migrations/ofs-to-nfs/evidence/fixtures/nfs-control-cohort \
 IMAGE=veecode/devportal-nfs:2.3.0-rc.2-nfs-local \
 DRYDOCK_NAME=nfs-control-batch-rerun5 \
 DRYDOCK_OUT_DIR=/tmp/nfs-control-cohort-rerun5/out \
@@ -125,8 +125,7 @@ rtk ./harness/batch/run-batch.sh /tmp/nfs-control-cohort/overlays \
   kubernetes,github-workflows,marketplace,veecode-theme,github-auth
 ```
 
-The command was run from the Drydock checkout root
-`/home/gio/devportal/veecode-drydock`.
+The command was run from the Drydock checkout root.
 
 The run used no normalizer, revision, Factory or repair step. It produced five
 case report directories under `/tmp/nfs-control-cohort-rerun5/report` and the

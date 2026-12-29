@@ -59,7 +59,7 @@ plugins:
                   icon: github
                   label: 'Git'
                   toolTip: 'Github'
-                  to: https://github.com/veecode-platform/devportal-distro
+                  to: https://github.com/veecode-platform/devportal-platform
 
   - package: oci://${PLUGIN_REGISTRY}/roadie-backstage-plugins:bs_1.49.4!roadiehq-backstage-plugin-security-insights
     disabled: true

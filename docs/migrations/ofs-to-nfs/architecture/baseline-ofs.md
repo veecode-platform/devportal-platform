@@ -76,6 +76,6 @@ resolved per selected package before any compatibility or migration claim.
 - [Initial OFS → NFS investigation](../research/2026-07-28-ofs-nfs-initial.md)
 - [NFS control cohort](../research/2026-07-28-ofs-nfs-control-cohort.md)
 - [Fleet inventory](../inventory/fleet-inventory.md)
-- [Drydock mechanism and NFS boundary](../../../../../veecode-drydock/findings/31-drydock-mechanism-and-nfs-boundary.md)
+- Drydock mechanism and NFS boundary: finding 31 of the (private) Drydock repository
 - [`packages/app/src/App.tsx`](../../../../packages/app/src/App.tsx)
 - [`packages/backend/src/index.ts`](../../../../packages/backend/src/index.ts)

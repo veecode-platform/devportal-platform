@@ -1,7 +1,7 @@
 site_name: Examples Catalog Documentation
 site_description: Complete guide to the VeeCode DevPortal examples folder and catalog entities
-repo_name: veecode-platform/devportal-base
-repo_url: https://github.com/veecode-platform/devportal-base
+repo_name: veecode-platform/devportal-platform
+repo_url: https://github.com/veecode-platform/devportal-platform
 edit_uri: edit/main/examples/techdocs/docs/
 nav:
   - Home: index.md

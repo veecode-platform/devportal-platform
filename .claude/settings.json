@@ -4,7 +4,6 @@
       "Bash(git add:*)",
       "Bash(git commit:*)",
       "Bash(markdownlint:*)",
-      "Bash(git -C /Users/andre/projetos/veecode/devportal-base log --oneline -20)",
       "Bash(grep:*)",
       "Bash(find:*)",
       "mcp__github__get_pull_request_status",
