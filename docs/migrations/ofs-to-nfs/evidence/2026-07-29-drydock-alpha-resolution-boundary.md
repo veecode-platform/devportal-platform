@@ -87,7 +87,7 @@ alpha-named Scalprum module. It is not evidence that the NFS package export
 
 The current Drydock `main` is clean at `163aa482`.
 
-[`harness/normalizer/bundle-facts.cjs`](https://github.com/veecode-platform/veecode-drydock/blob/163aa4825223f609fce352e72c9646904f4fa327/harness/normalizer/bundle-facts.cjs)
+`harness/normalizer/bundle-facts.cjs`
 extracts four facts from the selected OCI package:
 
 - `dist-scalprum/plugin-manifest.json`;
@@ -98,16 +98,16 @@ extracts four facts from the selected OCI package:
 It does not read the package's `package.json`, inspect `exports["./alpha"]`,
 or inspect an NFS feature's default export.
 
-[`harness/batch/gen-config.cjs`](https://github.com/veecode-platform/veecode-drydock/blob/163aa4825223f609fce352e72c9646904f4fa327/harness/batch/gen-config.cjs)
+`harness/batch/gen-config.cjs`
 derives frontend targets only from legacy metadata fields: `mountPoints`,
 `entityTabs`, `dynamicRoutes`, and `themes`. The target planner never changes
 the selected OCI selector to `/alpha`.
 
-When no legacy target is generated, [`harness/batch/probe-r2.cjs`](https://github.com/veecode-platform/veecode-drydock/blob/163aa4825223f609fce352e72c9646904f4fa327/harness/batch/probe-r2.cjs)
+When no legacy target is generated, `harness/batch/probe-r2.cjs`
 returns an empty result set successfully. The report then distinguishes some
 deferred surfaces, but a plugin whose real surface exists only in NFS is not
 rendered or attributed by the current R2 path. This boundary is already
-recorded in [`findings/31-drydock-mechanism-and-nfs-boundary.md`](https://github.com/veecode-platform/veecode-drydock/blob/163aa4825223f609fce352e72c9646904f4fa327/findings/31-drydock-mechanism-and-nfs-boundary.md).
+recorded in `findings/31-drydock-mechanism-and-nfs-boundary.md`.
 
 ### 4. The current cohort evidence does not claim otherwise
 

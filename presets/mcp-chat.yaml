@@ -24,7 +24,7 @@ version: 2.0.0
 # the boot (exit 78) unless `mcp` is selected before this preset.
 #
 # Canonical docs:
-# https://vertigobr.atlassian.net/wiki/spaces/VPI/pages/3461611522/
+# https://docs.platform.vee.codes/devportal/v2/integrations/mcp/
 #
 # Provider naming: `MCP_CHAT_*` follows the per-preset namespace convention
 # (other presets: `GITHUB_*`, `AZURE_*`, `KEYCLOAK_*`). The variable values

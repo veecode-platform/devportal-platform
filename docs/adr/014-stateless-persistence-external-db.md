@@ -3,7 +3,7 @@
 **Status:** Accepted
 **Date:** 2026-06-22
 **Related:** [ADR-010](./010-unified-image-and-presets.md), [ADR-013](./013-plugin-catalog-model.md)
-**Implements:** WS1 boot pre-step — [`docs/superpowers/plans/2026-06-22-stateless-persistence-pre-step.md`](../superpowers/plans/2026-06-22-stateless-persistence-pre-step.md)
+**Implements:** WS1 boot pre-step (the plan is kept outside this repository)
 
 ## Context
 
@@ -16,9 +16,9 @@ V2 made on-disk persistence a hard requirement. The chart provisions two `ReadWr
 On AWS these PVCs land on EBS, which is **single-AZ**. A `ReadWriteOnce` EBS volume binds the pod to the one
 Availability Zone its volume lives in. This turned a routine event into a sustained outage:
 
-- **Incident 2026-06-22:** the EKS cluster's Spot capacity for the node instance type dried up in the volumes'
-  AZ (`us-east-2a`). With no node available in that AZ, the single-replica DevPortal pod could not be
-  scheduled and served **503 for ~2h30** — it did not self-recover.
+- **Observed incident:** in a portal in use, the EKS cluster's Spot capacity for the node instance type dried
+  up in the volumes' AZ. With no node available in that AZ, the single-replica DevPortal pod could not be
+  scheduled and served **503 for hours** — it did not self-recover.
 - **V1 did not have this failure mode.** V1 ran SQLite `:memory:` (no PVC), so the pod could schedule in any
   AZ and recovered within minutes. The persistence delta introduced in V2 is what created the AZ pin.
 
@@ -156,6 +156,5 @@ degrade, idempotency) validated against a live Postgres per the WS1 plan's spike
 ## Notes for downstream consumers
 
 This is a **product/image** decision. Each deployment that adopts it owns its own infrastructure change —
-e.g. the `plataforma-interna` internal deployment provisions an external Postgres (RDS, a *permanent*-class
-resource per its own IaC charter) and flips the chart values; that work is tracked in that repository, not
-here.
+e.g. a deployment on AWS provisions an external Postgres (RDS) and flips the chart values; that work is
+tracked in the deployment's own repository, not here.

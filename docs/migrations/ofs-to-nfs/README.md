@@ -24,9 +24,8 @@ decisions.
 - `open-questions.md` records unresolved questions without promoting them to
   decisions.
 
-The Obsidian vault is a cross-repository index and continuity layer. It may
-point here, but it is not a second source of truth for the current decision
-state.
+Notes kept outside this repository may point here, but they are not a second
+source of truth for the current decision state.
 
 ## Current position
 
@@ -43,8 +42,7 @@ The current exploratory evidence is recorded in
 [`research/2026-07-28-ofs-nfs-initial.md`](research/2026-07-28-ofs-nfs-initial.md),
 the control cohort in
 [`research/2026-07-28-ofs-nfs-control-cohort.md`](research/2026-07-28-ofs-nfs-control-cohort.md),
-and the Drydock boundary in
-[`veecode-drydock/findings/31-drydock-mechanism-and-nfs-boundary.md`](../../../../veecode-drydock/findings/31-drydock-mechanism-and-nfs-boundary.md).
+and the Drydock boundary in finding 31 of the (private) Drydock repository.
 The first executable NFS host, Gate 0/1 results and the unchanged-artifact
 control cohort are frozen in
 [`evidence/2026-07-29-nfs-executable-control-cohort.md`](evidence/2026-07-29-nfs-executable-control-cohort.md).

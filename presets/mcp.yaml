@@ -14,7 +14,7 @@ version: 1.0.0
 # `auth.experimentalRefreshToken`, `permission.enabled: true`) is already
 # baked into `app-config.yaml` + `app-config.production.yaml` — this preset
 # does not re-declare it. See the canonical docs:
-# https://vertigobr.atlassian.net/wiki/spaces/VPI/pages/3461611522/
+# https://docs.platform.vee.codes/devportal/v2/integrations/mcp/
 #
 # Environmental prerequisites (NOT validated by the preset):
 #  1. Persistent DB (Postgres). OAuth signing keys + refresh-token state live
@@ -27,7 +27,7 @@ version: 1.0.0
 #     loopback; non-CLI clients (browsers, IDEs on a different host) need
 #     additional patterns layered in via `${VEECODE_APP_CONFIG}` overlay.
 #
-# Toolsets exposed (see Confluence § "Toolsets disponíveis"):
+# Toolsets exposed (see "Available toolsets" in the docs above):
 #  - mcp-actions:                explain
 #  - catalog:                    get-catalog-entity, validate-entity
 #  - scaffolder:                 validate-scaffolder

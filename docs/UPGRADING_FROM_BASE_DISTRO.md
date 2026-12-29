@@ -4,10 +4,10 @@ This guide is for operators running the **legacy two-image topology**
 on Backstage 1.49.x:
 
 - `docker.io/veecode/devportal-base:<tag>` (the lightweight runtime
-  built from [`veecode-platform/devportal-base`](https://github.com/veecode-platform/devportal-base)),
+  built from `devportal-base`),
   or
 - `docker.io/veecode/devportal:<tag>` (the distro built from
-  [`veecode-platform/devportal-distro`](https://github.com/veecode-platform/devportal-distro)
+  `devportal-distro`
   on top of base, with the dynamic-plugin set baked in)
 
 …who want to move to the **unified image**:
@@ -40,7 +40,7 @@ operator selects at runtime via `VEECODE_PRESETS`.
 
 The architectural rationale lives in
 [ADR-010 — Unified image, preset catalog, OCI dynamic plugins](./adr/010-unified-image-and-presets.md).
-[ADR-002 (Base vs distro image)](https://github.com/veecode-platform/devportal-base/blob/main/docs/adr/002-base-vs-distro-image.md)
+ADR-002 (Base vs distro image)
 in `devportal-base` is superseded by it.
 
 ## Quick reference
@@ -492,5 +492,5 @@ It does not include:
   [`presets/README.md` § "Two primary paths of use"](../presets/README.md).
 - **Issue tracker:** [`veecode-platform/devportal-platform/issues`](https://github.com/veecode-platform/devportal-platform/issues).
 - **Legacy profile YAMLs** (your source of truth for carry-over
-  config): [`devportal-base/app-config.<profile>.yaml`](https://github.com/veecode-platform/devportal-base)
-  and [`devportal-distro/profiles/`](https://github.com/veecode-platform/devportal-distro/tree/main/profiles).
+  config): `devportal-base/app-config.<profile>.yaml`
+  and `devportal-distro/profiles/`.

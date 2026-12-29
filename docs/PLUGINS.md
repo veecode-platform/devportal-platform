@@ -275,7 +275,7 @@ enabled by two composable presets:
   MCP server.
 
 The canonical operator docs (token flow, redirect-URI patterns,
-toolset list, SaaS card UX) live in the [Confluence "DevPortal MCP — Configuração para ferramentas externas"](https://vertigobr.atlassian.net/wiki/spaces/VPI/pages/3461611522/) page.
+toolset list, SaaS card UX) live in the [MCP integration](https://docs.platform.vee.codes/devportal/v2/integrations/mcp/) page of the public docs.
 
 ## What ships enabled by default
 
