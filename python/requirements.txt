@@ -12,7 +12,7 @@ beautifulsoup4==4.14.3
     # via mkdocs-mermaid2-plugin
 calver==2022.6.26
     # via -r python/requirements.in
-certifi==2024.7.4
+certifi==2026.10.18
     # via
     #   -r python/requirements.in
     #   requests
